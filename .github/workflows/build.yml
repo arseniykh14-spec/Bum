@@ -17,6 +17,7 @@ jobs:
         id: build
         uses: geode-sdk/build-geode-mod@main
         with:
+          sdk: given
           target: Android64
 
       - name: Upload mod
