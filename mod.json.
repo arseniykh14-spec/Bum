@@ -1,0 +1,26 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "*"
+  },
+  "id": "bum.no-extra-clicks",
+  "name": "No Extra Clicks",
+  "version": "v1.0.0",
+  "developer": "Bum",
+  "description": "Filters accidental repeated clicks.",
+  "settings": {
+    "enabled": {
+      "name": "Enable No Extra Clicks",
+      "type": "bool",
+      "default": true
+    },
+    "window-ms": {
+      "name": "Click filter (ms)",
+      "type": "int",
+      "default": 70,
+      "min": 0,
+      "max": 500
+    }
+  }
+}
